@@ -1,0 +1,11 @@
+{
+  "_help": "Add announcements at the top. date = YYYY-MM-DD. app = an app slug or empty.",
+  "updates": [
+    {
+      "date": "2026-12-20",
+      "title": "All five CartonIQ apps are on the website",
+      "app": "",
+      "body": "CorruGo, StealthText, PDF Atelier, SilentSignal and ArshX Offline AI each have their own page with features, screenshots and a Google Play link."
+    }
+  ]
+}

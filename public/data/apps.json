@@ -1,0 +1,534 @@
+{
+  "_help": "To add an app: copy an entry, change the fields, upload its assets into /assets/apps/<slug>/. status = published | upcoming | announcement | hidden. Delete an entry to remove an app. Order here = order on the site.",
+  "apps": [
+    {
+      "slug": "corrugo",
+      "name": "CorruGo",
+      "packageName": "com.cartoniq.corrugo",
+      "tagline": "Price corrugated boxes in seconds.",
+      "short": "Costing, quotations, customers, stock and plant tools for corrugated box makers, with a built-in assistant called Meera.",
+      "description": "CorruGo turns a box size into a clear price. Enter the size and board, add your own paper rates, wastage and margin, and see cost, selling price and profit update live. Then turn it into a GST quotation, track customers and dues, manage stock, and use plant tools for reels, pallets and box strength.",
+      "category": "Business tools",
+      "status": "published",
+      "accent": "#C73B07",
+      "theme": "light",
+      "icon": "assets/apps/corrugo/icon.png",
+      "hero": "assets/apps/corrugo/feature-graphic.webp",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cartoniq.corrugo",
+      "playUrlConfirmed": true,
+      "release": {
+        "minAndroid": "Android 8.0+"
+      },
+      "benefits": [
+        "Price any box from size, board and your own rates",
+        "Quotations with GST and amount in words",
+        "Customers, dues and stock in one place",
+        "Plant tools that save paper and time"
+      ],
+      "features": [
+        "Live costing: cost, selling price per box, order total and profit update as you type",
+        "3, 5 and 7-ply board with A, B, C and E flutes; per-layer GSM, BF and optional rate",
+        "Your own paper rates, wastage, lamination, die and plate cost, margin and GST",
+        "Cost breakdown with sheet size and box weight, and a \"how was this calculated\" view",
+        "Box Design Studio with live 3D box view and die-line (PRO)",
+        "PDF quotations with GST, amount in words and your company header; share or save",
+        "Customers with search, favourites, dues, ledger statement, WhatsApp, call and email",
+        "Orders and printable factory job cards",
+        "Stock in and out with history, categories and low-stock alerts",
+        "Plant tools: reel deckle, combo 2-up, BCT and stacking, pallet planner, reel weight, paper needed",
+        "Meera assistant: ask or speak in English, Hindi or Hinglish; asks yes or no before changing data",
+        "Five themes, backup and restore, and no sign-up needed"
+      ],
+      "howItWorks": [
+        {
+          "title": "Set your rates",
+          "text": "Save your paper rates, wastage and margin once."
+        },
+        {
+          "title": "Enter the box",
+          "text": "Type the size, quantity and board. Price updates live."
+        },
+        {
+          "title": "Send the quote",
+          "text": "Create a PDF quotation and share it in one tap."
+        },
+        {
+          "title": "Run the business",
+          "text": "Track customers, orders, dues and stock."
+        }
+      ],
+      "technical": {
+        "Package": "com.cartoniq.corrugo",
+        "Requires": "Android 8.0 or newer",
+        "Built with": "Kotlin and Jetpack Compose",
+        "Languages": "English, with Hindi and Hinglish in Meera",
+        "Data": "Stored on your phone; no account needed",
+        "Plans": "Free to install, with ads. Optional PRO: ₹199 per month, ₹1,299 per year or ₹2,999 lifetime."
+      },
+      "screenshots": [
+        {
+          "src": "assets/apps/corrugo/gallery/01-costing.webp",
+          "alt": "CorruGo costing screen showing selling price per box"
+        },
+        {
+          "src": "assets/apps/corrugo/gallery/02-cost-breakdown.webp",
+          "alt": "CorruGo cost breakdown with sheet size and box weight"
+        },
+        {
+          "src": "assets/apps/corrugo/gallery/03-quotations.webp",
+          "alt": "CorruGo quotation with GST and share button"
+        },
+        {
+          "src": "assets/apps/corrugo/gallery/04-customers.webp",
+          "alt": "CorruGo customers list with dues"
+        },
+        {
+          "src": "assets/apps/corrugo/gallery/05-stock.webp",
+          "alt": "CorruGo stock list with low-stock alerts"
+        },
+        {
+          "src": "assets/apps/corrugo/gallery/06-plant-tools.webp",
+          "alt": "CorruGo plant tools and pallet planner"
+        },
+        {
+          "src": "assets/apps/corrugo/gallery/07-meera.webp",
+          "alt": "Meera assistant chat in Hinglish"
+        },
+        {
+          "src": "assets/apps/corrugo/gallery/08-offline-private.webp",
+          "alt": "Why CorruGo: works offline, no sign-up, data on your phone"
+        }
+      ],
+      "heroRatio": "1024/500",
+      "seoTitle": "CorruGo: Corrugated Box Price Calculator App | CartonIQ",
+      "seoDesc": "Calculate corrugated box prices, quotations and profit with CorruGo, an Android app for box makers. Costing, stock and plant tools that work offline.",
+      "price": "Free + PRO"
+    },
+    {
+      "slug": "stealthtext",
+      "name": "StealthText",
+      "packageName": "com.cartoniq.stealthtext",
+      "tagline": "Your secrets, in plain sight.",
+      "short": "Encrypt text, files and voice notes, then hide them inside ordinary PNG photos. Core tools run on your device.",
+      "description": "StealthText is a privacy tool for Android. It encrypts a message, a PDF or TXT file, or a voice note with your password, then embeds it in the pixels of a PNG photo. Only someone with the password (and optional key file) can reveal it. It also includes a private vault, secret-sharing tools and several ways to protect access.",
+      "category": "Privacy and security",
+      "status": "published",
+      "accent": "#D3152F",
+      "theme": "dark",
+      "icon": "assets/apps/stealthtext/icon.png",
+      "hero": "assets/apps/stealthtext/banner.webp",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cartoniq.stealthtext",
+      "playUrlConfirmed": true,
+      "release": {
+        "minAndroid": "Android 10+"
+      },
+      "benefits": [
+        "AES-256-GCM encryption with a password-derived key",
+        "Hide text, PDF/TXT files and voice notes in photos",
+        "Core hide and reveal run on your device",
+        "15 interface languages"
+      ],
+      "features": [
+        "Hide and reveal encrypted text, PDF or TXT files (up to 20 MB) and voice notes",
+        "Choose a bit depth and see estimated image capacity",
+        "Smart Hiding places data in textured regions; Cover Scout ranks photos by how well they hide data",
+        "Generate a cover image (Sakura Washi, Origami or Film Grain), or take a photo",
+        "Invisible Text: hide a short message inside normal-looking text",
+        "Four Gates: separate passwords for several payload slots in one photo",
+        "Split Secret across two images, and Shamir split across 3 to 5 images",
+        "Hanko signatures using an Android Keystore key",
+        "Storm Mode (experimental): short text designed to survive JPEG compression",
+        "Private vault, app PIN, biometric unlock, shake-to-lock and screenshot protection",
+        "Decoy password, duress PIN, optional auto-wipe and clipboard auto-clear",
+        "Clean Photo removes location and camera data; Scan Image checks whether a photo may hide data",
+        "Dark and light themes; English, Hindi, Urdu, Arabic, Bengali, Spanish, French, Indonesian, Turkish, Portuguese, Russian, Persian, Tamil, Telugu and Marathi"
+      ],
+      "howItWorks": [
+        {
+          "title": "Prepare",
+          "text": "Choose text, a file or a voice note, and a cover photo."
+        },
+        {
+          "title": "Encrypt",
+          "text": "Your password derives the key that locks the payload."
+        },
+        {
+          "title": "Embed",
+          "text": "The data is woven into the PNG's pixels."
+        },
+        {
+          "title": "Reveal",
+          "text": "Open the PNG in StealthText and enter the password."
+        }
+      ],
+      "notes": [
+        "Keep the image as a PNG. JPEG compression, resizing, filters or apps that recompress photos can destroy hidden data; share as a file or document.",
+        "StealthText is a privacy tool, not a guarantee of anonymity. Do not rely on it as the only protection for life-critical secrets."
+      ],
+      "technical": {
+        "Package": "com.cartoniq.stealthtext",
+        "Requires": "Android 10 or newer",
+        "Built with": "Kotlin and Jetpack Compose",
+        "Cryptography": "AES-256-GCM, PBKDF2-HMAC-SHA256",
+        "Data": "No account and no app server for secret content",
+        "Ads": "Contains Google AdMob ads and a consent prompt"
+      },
+      "screenshots": [
+        {
+          "src": "assets/apps/stealthtext/gallery/01-home.webp",
+          "alt": "StealthText home screen"
+        },
+        {
+          "src": "assets/apps/stealthtext/gallery/02-encode-text.webp",
+          "alt": "StealthText encode text screen"
+        },
+        {
+          "src": "assets/apps/stealthtext/gallery/03-reveal.webp",
+          "alt": "StealthText reveal screen with password and key file"
+        },
+        {
+          "src": "assets/apps/stealthtext/gallery/04-hide-file.webp",
+          "alt": "StealthText hide a file screen"
+        },
+        {
+          "src": "assets/apps/stealthtext/gallery/05-voice-studio.webp",
+          "alt": "StealthText voice studio"
+        },
+        {
+          "src": "assets/apps/stealthtext/gallery/06-menu.webp",
+          "alt": "StealthText navigation menu"
+        },
+        {
+          "src": "assets/apps/stealthtext/gallery/07-quick-tools.webp",
+          "alt": "StealthText quick tools"
+        },
+        {
+          "src": "assets/apps/stealthtext/gallery/08-dark-or-light.webp",
+          "alt": "StealthText dark and light themes"
+        }
+      ],
+      "heroRatio": "1200/628",
+      "seoTitle": "StealthText: Hide Text and Files in Photos | CartonIQ",
+      "seoDesc": "Hide private text, files and voice notes inside ordinary photos. A privacy-focused Android app built for offline use. Free with ads.",
+      "price": "Free with ads"
+    },
+    {
+      "slug": "pdf-atelier",
+      "name": "PDF Atelier",
+      "packageName": "com.cartoniq.pdfstudiopro",
+      "tagline": "A private studio for your documents.",
+      "short": "Read PDFs on a 3D bookshelf, then edit, scan, sign, redact and more with 35 tools. No ads, no subscription.",
+      "description": "PDF Atelier is a premium PDF reader and editor for Android. Your PDFs sit on a 3D bookshelf with a real page-curl reading room, backed by 35 tools for scanning, OCR, signing, redacting, organizing and merging. An optional Ask AI feature works with your own API key. Pay once and everything is unlocked, with no ads and no subscription.",
+      "category": "Productivity",
+      "status": "published",
+      "price": "₹40 one-time",
+      "accent": "#2B1B4A",
+      "theme": "dark",
+      "icon": "assets/apps/pdf-atelier/icon.png",
+      "hero": "assets/apps/pdf-atelier/banner.webp",
+      "heroRatio": "1200/628",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cartoniq.pdfstudiopro",
+      "playUrlConfirmed": true,
+      "release": {
+        "minAndroid": ""
+      },
+      "benefits": [
+        "35 PDF tools for one payment of ₹40",
+        "No account, no ads, no tracking",
+        "Most tools work offline",
+        "An encrypted PDF vault, app lock and screenshot blocking"
+      ],
+      "features": [
+        "3D bookshelf library with covers, bookmark ribbons and reading progress",
+        "Reading room with a page-curl animation that follows your finger, candlelight reading light, and single or open-book view",
+        "Pinch zoom from 1x to 4x, in-book search with highlights, bookmarks and a page slider",
+        "Read aloud with page auto-turn, including scanned pages via OCR; the voice switches for Hindi text",
+        "Smart Scanner: take photos or pick from the gallery, auto-crop edges, Original, Enhanced, Gray and B&W filters, High, Medium or Small file quality, and optional OCR so the PDF is searchable",
+        "OCR to turn scanned PDFs or photos into searchable PDF and text, in English and Hindi",
+        "Smart Redact finds phone numbers, emails, Aadhaar, PAN and card numbers, reads up to 40 pages on your phone, and turns pages with boxes into images so the hidden text is really gone",
+        "Sign and Fill with a saved signature, text, date, tick and cross",
+        "Merge, split, compress, Image to PDF, Page Organizer, crop and trim, fill forms, compare two PDFs, extract images and clean hidden metadata",
+        "Voice to PDF, translator and flashcards",
+        "Diagram Studio: AI-built flowcharts and mind maps from any PDF, with export to PNG (Standard, Sharp or Ultra), PDF or SVG",
+        "Ask AI to summarize, answer, pull out key dates and translate, using your own key (for example a free Gemini key) with Gemini, OpenAI, Groq, OpenRouter or any OpenAI-style server",
+        "Encrypted PDF Vault, app lock with fingerprint, face or screen lock, block screenshots and private reading",
+        "Ask before sending text to AI, and clear temporary files on every start",
+        "Dawn, Midnight and system themes, four accent colours and a Reduce Motion option"
+      ],
+      "howItWorks": [
+        {
+          "title": "Add your PDFs",
+          "text": "Open files from your phone and see them on the shelf."
+        },
+        {
+          "title": "Read",
+          "text": "Turn pages with the page curl, search, bookmark or listen."
+        },
+        {
+          "title": "Edit",
+          "text": "Scan, sign, redact, merge, split or organize pages."
+        },
+        {
+          "title": "Ask AI (optional)",
+          "text": "Add your own key to chat with a document."
+        }
+      ],
+      "notes": [
+        "Ask AI is optional and uses your own API key, stored encrypted with the Android Keystore. The app asks before anything is sent to the AI provider."
+      ],
+      "technical": {
+        "Package": "com.cartoniq.pdfstudiopro",
+        "Price": "₹40, one-time payment",
+        "Ads and subscriptions": "None",
+        "Offline": "Most tools work offline",
+        "AI": "Optional, bring your own key; sends only the text you choose",
+        "Compatibility": "Built for Android 16, including 16 KB page size support",
+        "Fonts": "Fraunces and DM Sans (SIL Open Font License)"
+      },
+      "screenshots": [
+        {
+          "src": "assets/apps/pdf-atelier/gallery/01-home.webp",
+          "alt": "PDF Atelier home with continue reading, tools and Ask the Atelier"
+        },
+        {
+          "src": "assets/apps/pdf-atelier/gallery/02-read-like-books.webp",
+          "alt": "PDF Atelier 3D bookshelf and page-curl reading room"
+        },
+        {
+          "src": "assets/apps/pdf-atelier/gallery/03-smart-redact.webp",
+          "alt": "PDF Atelier Smart Redact blacking out private details"
+        },
+        {
+          "src": "assets/apps/pdf-atelier/gallery/04-smart-scanner.webp",
+          "alt": "PDF Atelier Smart Scanner with filters and OCR"
+        },
+        {
+          "src": "assets/apps/pdf-atelier/gallery/05-ask-ai.webp",
+          "alt": "PDF Atelier Ask AI summarizing a document"
+        },
+        {
+          "src": "assets/apps/pdf-atelier/gallery/06-diagram-studio.webp",
+          "alt": "PDF Atelier Diagram Studio with export options"
+        },
+        {
+          "src": "assets/apps/pdf-atelier/gallery/07-privacy.webp",
+          "alt": "PDF Atelier privacy and security settings"
+        }
+      ],
+      "seoTitle": "PDF Atelier: Offline PDF Editor for Android | CartonIQ",
+      "seoDesc": "Offline PDF editor for Android with smart redaction, Hindi and English OCR, signing and merge tools. No ads, no subscription. Pay ₹40 once."
+    },
+    {
+      "slug": "silentsignal",
+      "name": "SilentSignal",
+      "packageName": "com.cartoniq.silentsignal",
+      "tagline": "Communication through sound. No internet.",
+      "short": "Send short messages between phones using sound. No Wi-Fi, no Bluetooth, no mobile data, no account.",
+      "description": "SilentSignal turns short text messages into sound signals that another phone listens to and decodes. It works without Wi-Fi, Bluetooth or mobile data, and needs no account. Share a room code with the people you want to talk to, choose Ultrasonic or Audible mode, and chat, share a Wi-Fi password or contact card, or send a nearby SOS signal.",
+      "category": "Communication",
+      "status": "published",
+      "price": "Free",
+      "accent": "#2A1055",
+      "theme": "dark",
+      "icon": "assets/apps/silentsignal/icon.png",
+      "hero": "assets/apps/silentsignal/banner.webp",
+      "heroRatio": "1024/500",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cartoniq.silentsignal",
+      "playUrlConfirmed": true,
+      "release": {
+        "minAndroid": ""
+      },
+      "benefits": [
+        "Messages travel as sound between phones",
+        "No Wi-Fi, Bluetooth or mobile data needed",
+        "Private rooms with a shared room code",
+        "No accounts, no internet permission, no trackers"
+      ],
+      "features": [
+        "Turn short text messages into sound signals that another phone listens to and decodes",
+        "Ultrasonic mode (17 to 20 kHz, the default) that is near-silent to most adults, and Audible mode (1.5 to 4 kHz) that is more reliable in noisy rooms",
+        "Private rooms: only phones with the same room code can read the messages",
+        "Live decoding screen showing clarity and progress, with an error check at the end",
+        "Quick replies above the keyboard: up to 12 of your own, 30 characters each",
+        "Delivery receipts that reply with a small chirp when a message arrives, and optional vibration on new messages",
+        "Quick share to send a Wi-Fi password or a contact card through sound",
+        "SOS beacon to send a nearby help signal, with an optional experimental relay that re-broadcasts messages to extend range",
+        "Fast mode (about twice as quick, less reliable in noise), Auto-switch to Audible after two unanswered Ultrasonic messages, and repeat each message 1x, 2x or 3x",
+        "PIN lock with auto-lock timing and fingerprint unlock",
+        "Privacy screen that hides the app in recent apps and blocks screenshots",
+        "Chat history off by default, stored only on the phone, with optional auto-delete after 5 minutes, 10 minutes or 1 hour",
+        "Activity dashboard with a weekly chart, and a Check my phone tool",
+        "No accounts, no internet permission and no trackers"
+      ],
+      "howItWorks": [
+        {
+          "title": "Share a room code",
+          "text": "Agree on a code with the people you want to talk to. Same code, same room."
+        },
+        {
+          "title": "Pick a signal",
+          "text": "Ultrasonic is near-silent. Audible is better in noisy rooms."
+        },
+        {
+          "title": "Send",
+          "text": "Type a message or tap a quick reply. Your phone plays it as sound."
+        },
+        {
+          "title": "Listen",
+          "text": "The other phone decodes it and can reply with a delivery chirp."
+        }
+      ],
+      "technical": {
+        "Package": "com.cartoniq.silentsignal",
+        "Price": "Free",
+        "Connection": "None: no Wi-Fi, Bluetooth or mobile data",
+        "Modes": "Ultrasonic (17 to 20 kHz) and Audible (1.5 to 4 kHz)",
+        "Account": "Not required",
+        "Permissions": "No internet permission",
+        "Data": "Chat history off by default; stored only on your phone"
+      },
+      "screenshots": [
+        {
+          "src": "assets/apps/silentsignal/gallery/01-communication-without-internet.webp",
+          "alt": "SilentSignal chat in a ghost room with ultrasonic mode"
+        },
+        {
+          "src": "assets/apps/silentsignal/gallery/02-phone-speaks-phone-listens.webp",
+          "alt": "SilentSignal sending on one phone and decoding on another"
+        },
+        {
+          "src": "assets/apps/silentsignal/gallery/03-choose-your-signal.webp",
+          "alt": "SilentSignal ultrasonic and audible modes with settings"
+        },
+        {
+          "src": "assets/apps/silentsignal/gallery/04-room-code.webp",
+          "alt": "SilentSignal room code setting"
+        },
+        {
+          "src": "assets/apps/silentsignal/gallery/05-quick-replies.webp",
+          "alt": "SilentSignal quick replies and delivery receipts"
+        },
+        {
+          "src": "assets/apps/silentsignal/gallery/06-share-wifi-and-contacts.webp",
+          "alt": "SilentSignal sending a Wi-Fi password and contact card"
+        },
+        {
+          "src": "assets/apps/silentsignal/gallery/07-sos.webp",
+          "alt": "SilentSignal SOS beacon and relay for others"
+        },
+        {
+          "src": "assets/apps/silentsignal/gallery/08-privacy.webp",
+          "alt": "SilentSignal PIN lock and privacy settings"
+        }
+      ],
+      "notes": [
+        "Ultrasonic performance varies by phone speaker and microphone. In a noisy room, switch to Audible mode.",
+        "The SOS feature is best-effort and is not a replacement for emergency services."
+      ],
+      "seoTitle": "SilentSignal: Offline Data Transfer Over Sound | CartonIQ",
+      "seoDesc": "Send data between nearby phones using sound, with no internet, Wi-Fi or Bluetooth connection. Free Android app, no account needed."
+    },
+    {
+      "slug": "arshx-offline-ai",
+      "name": "ArshX Offline AI",
+      "packageName": "com.arshx.assistant",
+      "tagline": "A private AI assistant that runs on your phone.",
+      "short": "Chat with your own GGUF model, fully on your device. No account, no cloud AI, no ads, no analytics and no internet permission.",
+      "description": "ArshX Offline AI is a private chat assistant for Android that runs your own GGUF model locally. Pick your model file once and it is read in place, never copied or bundled. There is no account, no cloud AI, no ads, no analytics and no internet permission. Add voice, memory, personalities, your own files and a vault, all working on the phone.",
+      "category": "AI and productivity",
+      "status": "published",
+      "price": "Free",
+      "accent": "#14110E",
+      "theme": "dark",
+      "icon": "assets/apps/arshx-offline-ai/icon.png",
+      "hero": "assets/apps/arshx-offline-ai/banner.webp",
+      "heroRatio": "1024/500",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arshx.assistant",
+      "playUrlConfirmed": true,
+      "links": [
+        {
+          "label": "Source on GitHub",
+          "url": "https://github.com/CartonIQ/ArshX"
+        }
+      ],
+      "release": {
+        "minAndroid": ""
+      },
+      "benefits": [
+        "100% offline: runs your own GGUF model on the phone",
+        "No account, no ads, no analytics, no internet permission",
+        "Voice, memory, personalities and chat with your files",
+        "Private vault and encrypted backups"
+      ],
+      "features": [
+        "Streaming replies with Markdown and code blocks; copy, stop, and regenerate while keeping every version",
+        "Chat history with search, folders, pins and tags",
+        "Import your own GGUF model via Android file access; add several models and switch with one tap",
+        "Swift, Balanced and Deep profiles, threads setting, auto-tune and a phone temperature display",
+        "Five built-in personalities (Everyday, Ronin, Sensei, Scribe, Shogun), your own personalities and Haiku mode",
+        "Prompt library and slash commands: /summarize, /rewrite, /explain, /translate, /proofread, /ideas, /plan",
+        "Memory you approve, with review and delete",
+        "Voice: tap to talk, replies spoken sentence by sentence, auto-listen and tap to interrupt",
+        "Confirmed actions for alarms, timers and calendar events; nothing runs until you confirm",
+        "Phone protection: slows down when warm, stops when hot, and warns or stops on low battery",
+        "Share to Assistant and Smart Clipboard to summarize, rewrite, translate or explain text from any app",
+        "Chat with your files: text, Markdown, CSV, JSON, HTML or simple PDFs, searched on the phone, with the passages used shown",
+        "Offline translator, daily briefing, home-screen widget and quick-settings tile",
+        "Private vault with fingerprint or screen-lock, hidden recents and blocked screenshots",
+        "Encrypted backups with AES-256-GCM, chat export and Delete My Data",
+        "Night, Bone and system themes, reduce-effects option and haptics"
+      ],
+      "howItWorks": [
+        {
+          "title": "Pick your model",
+          "text": "Choose a GGUF file on your phone once. It is read in place."
+        },
+        {
+          "title": "Choose a profile",
+          "text": "Swift, Balanced or Deep, tuned to your phone."
+        },
+        {
+          "title": "Chat or talk",
+          "text": "Type, speak, or send text from any app."
+        },
+        {
+          "title": "Keep it yours",
+          "text": "Memories, files and backups stay on your device."
+        }
+      ],
+      "notes": [
+        "A large model on a phone is much slower and less capable than cloud AI. Expect a few tokens per second and a warm phone; smaller models run faster and more reliably.",
+        "Chat with your files cannot read scanned PDFs or PDFs with special fonts. Alarm times without am/pm are taken as written. Runs on the CPU only, and there is no GPU acceleration."
+      ],
+      "technical": {
+        "Package": "com.arshx.assistant",
+        "Price": "Free",
+        "Models": "Bring your own GGUF model; not bundled",
+        "Internet": "No internet permission",
+        "Data": "No account, ads or analytics; everything stays on the device",
+        "Backups": "AES-256-GCM with your passphrase",
+        "Compatibility": "Built for Android 16, including 16 KB page size support"
+      },
+      "screenshots": [
+        {
+          "src": "assets/apps/arshx-offline-ai/gallery/01-private-chat.webp",
+          "alt": "ArshX private chat with a local model"
+        },
+        {
+          "src": "assets/apps/arshx-offline-ai/gallery/02-home.webp",
+          "alt": "ArshX home with model card, voice, files, prompts and briefing"
+        },
+        {
+          "src": "assets/apps/arshx-offline-ai/gallery/03-navigation.webp",
+          "alt": "ArshX navigation drawer with chats, models, personalities, appearance and settings"
+        },
+        {
+          "src": "assets/apps/arshx-offline-ai/gallery/04-settings.webp",
+          "alt": "ArshX model and performance settings with Swift, Balanced and Deep"
+        }
+      ],
+      "seoTitle": "ArshX Offline AI: Private AI Chat on Android | CartonIQ",
+      "seoDesc": "Run private AI chat on your Android phone with your own local GGUF models. No account, no ads, no internet permission. Free."
+    }
+  ]
+}
