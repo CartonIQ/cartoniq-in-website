@@ -5,7 +5,7 @@ def head(file,title,desc,key,extra="",img=None):
     global CUR
     CUR=key
     url=f"{D}/{file if file!='index.html' else ''}"
-    img=img or f"{D}/assets/brand/og-cartoniq.png"
+    img=img or f"{D}/assets/brand/cartoniq-og-image.jpg"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <base href="/"><title>{title}</title><meta name="description" content="{desc}"><meta name="theme-color" content="#F4EEDF">
