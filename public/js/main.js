@@ -105,7 +105,7 @@ function enquiry() {
 (async () => {
   try { [SITE, { apps: APPS }, { updates: UPDATES }] = await Promise.all([get("data/site.json"), get("data/apps.json"), get("data/updates.json")]); }
   catch (e) { if ($(".hdr")) { bindMenu(); reveal(); return; } document.body.innerHTML = `<p style="padding:2rem;font-family:sans-serif">Could not load site data. Open the site through a local web server (see README), not by double-clicking the file.</p>`; return; }
-  loader(); chrome();
+  chrome();
   $$("[data-email]").forEach(el => { el.textContent = SITE.email; if (el.tagName === "A") el.href = "mailto:" + SITE.email; });
   $$("[data-github]").forEach(el => el.href = SITE.github);
   document.documentElement.style.setProperty("--n", visible().length);
