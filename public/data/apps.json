@@ -3,7 +3,7 @@
   "apps": [
     {
       "slug": "corrugo",
-      "privacy": "https://cartoniq.runs-at.dev/CorruGo_Privacy/",
+      "privacy": "https://cartoniq.in/privacy/corrugo/",
       "name": "CorruGo",
       "packageName": "com.cartoniq.corrugo",
       "tagline": "Price corrugated boxes in seconds.",
@@ -107,7 +107,7 @@
     },
     {
       "slug": "stealthtext",
-      "privacy": "https://cartoniq.github.io/privacy/",
+      "privacy": "https://cartoniq.in/privacy/stealthtext/",
       "name": "StealthText",
       "packageName": "com.cartoniq.stealthtext",
       "tagline": "Your secrets, in plain sight.",
@@ -216,7 +216,7 @@
     },
     {
       "slug": "pdf-atelier",
-      "privacy": "https://cartoniq.runs-at.dev/Pdf_Atelier_Privacy/",
+      "privacy": "https://cartoniq.in/privacy/pdf-atelier/",
       "name": "PDF Atelier",
       "packageName": "com.cartoniq.pdfstudiopro",
       "tagline": "A private studio for your documents.",
@@ -323,7 +323,7 @@
     },
     {
       "slug": "silentsignal",
-      "privacy": "https://cartoniq.github.io/privacy/",
+      "privacy": "https://cartoniq.in/privacy/silentsignal/",
       "name": "SilentSignal",
       "packageName": "com.cartoniq.silentsignal",
       "tagline": "Communication through sound. No internet.",
@@ -434,7 +434,7 @@
     },
     {
       "slug": "arshx-offline-ai",
-      "privacy": "https://cartoniq.runs-at.dev/ArshX_Privacy/",
+      "privacy": "https://cartoniq.in/privacy/arshx/",
       "name": "ArshX Offline AI",
       "packageName": "com.arshx.assistant",
       "tagline": "A private AI assistant that runs on your phone.",
